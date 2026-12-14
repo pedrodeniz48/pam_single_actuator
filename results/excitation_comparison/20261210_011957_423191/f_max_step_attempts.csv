@@ -1,0 +1,83 @@
+source,initial_fmax_N,estimated_fmax_N,MSE_mm2,success,active_bound,message,parameter,excitation,noise_mm,seed
+initial_1200,1200.0,1500.0000000000828,1.1947980433243405e-23,True,0,`xtol` termination condition is satisfied.,f_max,step,0.0,
+initial_1800,1800.0,1500.0000000000205,7.400991694816195e-25,True,0,`xtol` termination condition is satisfied.,f_max,step,0.0,
+initial_1200,1200.0,1500.0733550322968,0.009863346241985276,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,0.0
+initial_1800,1800.0,1500.0733553493828,0.009863346241986828,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,0.0
+initial_1200,1200.0,1500.0047518373224,0.010479988688388918,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,1.0
+initial_1800,1800.0,1500.004752098052,0.010479988688392805,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,1.0
+initial_1200,1200.0,1500.0920555251323,0.009805943540179007,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,2.0
+initial_1800,1800.0,1500.0920555250652,0.009805943540178396,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,2.0
+initial_1200,1200.0,1499.9587027508417,0.009895498280806223,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,3.0
+initial_1800,1800.0,1499.9587031842825,0.009895498280806913,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,3.0
+initial_1200,1200.0,1499.9937756632798,0.009711599633331193,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,4.0
+initial_1800,1800.0,1499.9937759815202,0.009711599633331763,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,4.0
+initial_1200,1200.0,1499.9248775984702,0.010187345628771398,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,5.0
+initial_1800,1800.0,1499.924877480395,0.010187345628771348,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,5.0
+initial_1200,1200.0,1499.932400610523,0.010019741207128622,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,6.0
+initial_1800,1800.0,1499.9324009315214,0.010019741207130643,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,6.0
+initial_1200,1200.0,1500.00273111586,0.00993323269220996,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,7.0
+initial_1800,1800.0,1500.0027314637703,0.009933232692209365,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,7.0
+initial_1200,1200.0,1500.102885113233,0.01040663646394605,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,8.0
+initial_1800,1800.0,1500.1028854113051,0.010406636463948477,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,8.0
+initial_1200,1200.0,1499.9442437709824,0.010034732699292328,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,9.0
+initial_1800,1800.0,1499.9442442081727,0.010034732699292037,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,9.0
+initial_1200,1200.0,1500.0579863396572,0.009961512094142306,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,10.0
+initial_1800,1800.0,1500.0579866531593,0.009961512094144231,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,10.0
+initial_1200,1200.0,1499.9968358458304,0.010278967376656012,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,11.0
+initial_1800,1800.0,1499.9968358457681,0.010278967376657086,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,11.0
+initial_1200,1200.0,1499.9790286430057,0.010052527911420002,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,12.0
+initial_1800,1800.0,1499.9790286429422,0.01005252791142019,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,12.0
+initial_1200,1200.0,1499.9949041143648,0.009771531587352549,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,13.0
+initial_1800,1800.0,1499.9949044383432,0.009771531587352712,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,13.0
+initial_1200,1200.0,1500.045220650321,0.009947888078269018,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,14.0
+initial_1800,1800.0,1500.045220936941,0.009947888078272368,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,14.0
+initial_1200,1200.0,1499.975776440586,0.009858312658283824,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,15.0
+initial_1800,1800.0,1499.9757764405192,0.009858312658284164,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,15.0
+initial_1200,1200.0,1500.002219647972,0.010219944682596708,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,16.0
+initial_1800,1800.0,1500.0022199856396,0.010219944682597966,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,16.0
+initial_1200,1200.0,1499.972696663587,0.010185053742437075,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,17.0
+initial_1800,1800.0,1499.972696663493,0.010185053742437533,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,17.0
+initial_1200,1200.0,1500.0009292523139,0.009928902786641425,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,18.0
+initial_1800,1800.0,1500.0009295700413,0.009928902786642697,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,18.0
+initial_1200,1200.0,1499.9829790983633,0.00967199949033615,True,0,`xtol` termination condition is satisfied.,f_max,step,0.1,19.0
+initial_1800,1800.0,1499.9829794704428,0.00967199949034042,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,0.1,19.0
+initial_1200,1200.0,1500.734268069924,0.9863344668062045,True,0,`xtol` termination condition is satisfied.,f_max,step,1.0,0.0
+initial_1800,1800.0,1500.734268058766,0.9863344668062056,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,0.0
+initial_1200,1200.0,1500.047545501037,1.0479988670767268,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,1.0
+initial_1800,1800.0,1500.047545870028,1.047998867076798,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,1.0
+initial_1200,1200.0,1500.921392740162,0.9805945024608844,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,2.0
+initial_1800,1800.0,1500.9213932671337,0.9805945024608682,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,2.0
+initial_1200,1200.0,1499.5871701771166,0.9895497928599888,True,0,`xtol` termination condition is satisfied.,f_max,step,1.0,3.0
+initial_1800,1800.0,1499.587170280041,0.9895497928599865,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,3.0
+initial_1200,1200.0,1499.9377549062776,0.9711599622257333,True,0,`xtol` termination condition is satisfied.,f_max,step,1.0,4.0
+initial_1800,1800.0,1499.9377548994046,0.9711599622257421,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,4.0
+initial_1200,1200.0,1499.24950162058,1.0187347044825101,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,5.0
+initial_1800,1800.0,1499.249502235508,1.0187347044824746,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,5.0
+initial_1200,1200.0,1499.3244126600514,1.001974003324624,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,6.0
+initial_1800,1800.0,1499.324412652378,1.0019740033246247,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,6.0
+initial_1200,1200.0,1500.0273164499813,0.9933232692062429,True,0,`xtol` termination condition is satisfied.,f_max,step,1.0,7.0
+initial_1800,1800.0,1500.027316778967,0.9933232692062448,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,7.0
+initial_1200,1200.0,1501.0302853566643,1.0406631645738258,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,8.0
+initial_1800,1800.0,1501.0302854519846,1.0406631645738333,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,8.0
+initial_1200,1200.0,1499.4427248381385,1.003473213103136,True,0,`xtol` termination condition is satisfied.,f_max,step,1.0,9.0
+initial_1800,1800.0,1499.4427249717355,1.0034732131031399,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,9.0
+initial_1200,1200.0,1500.5803454297268,0.9961510991127271,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,10.0
+initial_1800,1800.0,1500.5803454548675,0.9961510991127213,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,10.0
+initial_1200,1200.0,1499.9683599326584,1.0278967376891903,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,11.0
+initial_1800,1800.0,1499.9683598163133,1.0278967376891877,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,11.0
+initial_1200,1200.0,1499.790336933917,1.0052527919648462,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,12.0
+initial_1800,1800.0,1499.7903368184193,1.0052527919648473,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,12.0
+initial_1200,1200.0,1499.9490416143005,0.9771531581380647,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,13.0
+initial_1800,1800.0,1499.949041586271,0.9771531581380646,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,13.0
+initial_1200,1200.0,1500.4525790306516,0.9947886936988627,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,14.0
+initial_1800,1800.0,1500.4525792004836,0.9947886936988803,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,14.0
+initial_1200,1200.0,1499.757840186465,0.9858312706736034,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,15.0
+initial_1800,1800.0,1499.757840054616,0.9858312706736065,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,15.0
+initial_1200,1200.0,1500.0222025799674,1.0219944682098059,True,0,`xtol` termination condition is satisfied.,f_max,step,1.0,16.0
+initial_1800,1800.0,1500.0222028025648,1.0219944682098128,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,16.0
+initial_1200,1200.0,1499.7271534609747,1.0185054250040488,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,17.0
+initial_1800,1800.0,1499.7271543936652,1.018505425003924,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,17.0
+initial_1200,1200.0,1500.0092983476688,0.992890278656636,True,0,`xtol` termination condition is satisfied.,f_max,step,1.0,18.0
+initial_1800,1800.0,1500.009298342795,0.992890278656638,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,18.0
+initial_1200,1200.0,1499.8297651130513,0.9671999307203646,True,0,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,step,1.0,19.0
+initial_1800,1800.0,1499.8297653623033,0.9671999307204019,True,0,`ftol` termination condition is satisfied.,f_max,step,1.0,19.0

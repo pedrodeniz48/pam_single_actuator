@@ -1,0 +1,54 @@
+{
+  "mass": 12.0,
+  "duration": 5.0,
+  "noise_mm": [
+    0.1,
+    1.0
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "fmax": 1500.0,
+  "dse": 0.9998,
+  "selected": [
+    [
+      "d_se",
+      "sine_1.0Hz"
+    ],
+    [
+      "d_se",
+      "sine_1.1Hz"
+    ],
+    [
+      "f_max",
+      "sine_1Hz"
+    ],
+    [
+      "f_max",
+      "step"
+    ]
+  ],
+  "force_fit_start": 1,
+  "damping_fit_start": 0,
+  "force_validation": "0.75 Hz",
+  "damping_validation": "step"
+}

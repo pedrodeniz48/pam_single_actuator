@@ -1,0 +1,2 @@
+true_value,true_cost_mm2,estimate,estimate_cost_mm2,absolute_error_pct,source
+1500.0,0.0,1500.0000000000002,1.586789177168702e-26,1.5158245029548804e-14,grid_refined_101

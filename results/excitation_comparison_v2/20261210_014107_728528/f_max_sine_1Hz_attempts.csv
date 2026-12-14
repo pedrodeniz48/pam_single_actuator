@@ -1,0 +1,43 @@
+source,initial,estimate,MSE_mm2,success,message,parameter,excitation,noise_mm,seed
+grid_101,1502.5,1500.0000000000018,9.141285477167523e-27,True,`gtol` termination condition is satisfied.,f_max,sine_1Hz,0.0,
+grid_101,1502.5,1499.9937855012383,0.009872762832190768,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,0.0
+grid_100,1497.5,1499.7688045635873,0.010468909623285526,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,1.0
+grid_101,1502.5,1500.0620278920208,0.009819987000114782,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,0.1,2.0
+grid_101,1502.5,1500.1868613816637,0.009891229513045281,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,3.0
+grid_101,1502.5,1500.0769598988065,0.009710440859072153,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,4.0
+grid_101,1502.5,1500.1128019599116,0.010194597679273908,True,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,sine_1Hz,0.1,5.0
+grid_100,1497.5,1499.9380940646463,0.01002695216993991,True,`gtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,6.0
+grid_100,1497.5,1499.9203007938245,0.009931925713237729,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,0.1,7.0
+grid_101,1502.5,1500.1491796536325,0.010420549323077894,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,8.0
+grid_100,1497.5,1499.7383752716858,0.010025957681369022,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,0.1,9.0
+grid_101,1502.5,1500.1177210133799,0.009964539363028962,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,0.1,10.0
+grid_100,1497.5,1499.9797092607328,0.010278899197305121,True,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,sine_1Hz,0.1,11.0
+grid_100,1497.5,1499.9652031011408,0.010053047733687249,True,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,sine_1Hz,0.1,12.0
+grid_100,1497.5,1499.8931012706298,0.009769205334531798,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,0.1,13.0
+grid_101,1502.5,1499.9957045749286,0.009951465624831533,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,14.0
+grid_101,1502.5,1500.1141096708593,0.009856640997697695,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,0.1,15.0
+grid_100,1497.5,1499.956752966613,0.010219564406140372,True,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,sine_1Hz,0.1,16.0
+grid_101,1502.5,1500.0149448376642,0.010186312822729833,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,17.0
+grid_101,1502.5,1500.047353583436,0.009928441579774063,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,0.1,18.0
+grid_100,1497.5,1499.9707803529777,0.009672330372306595,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,0.1,19.0
+grid_100,1497.5,1499.9390262873346,0.9872762976877083,True,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,sine_1Hz,1.0,0.0
+grid_100,1497.5,1497.7574759903903,1.0469172110986893,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,1.0
+grid_101,1502.5,1500.621782470133,0.9819989354778537,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,2.0
+grid_101,1502.5,1501.8497359946548,0.9891328894984556,True,Both `ftol` and `xtol` termination conditions are satisfied.,f_max,sine_1Hz,1.0,3.0
+grid_101,1502.5,1500.7815949676506,0.9710431646398636,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,4.0
+grid_101,1502.5,1501.141321036336,1.0194577598845334,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,5.0
+grid_100,1497.5,1499.381707386108,1.0026951803702278,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,6.0
+grid_100,1497.5,1499.1850061522437,0.993189500696112,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,7.0
+grid_101,1502.5,1501.4777192730244,1.042060422327016,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,8.0
+grid_100,1497.5,1497.3862116698692,1.0025866378060893,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,9.0
+grid_102,1507.5,1504.968134450165,0.9948346011752319,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,1.0,10.0
+grid_102,1507.5,1503.7392850534648,1.025248563003108,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,11.0
+grid_100,1497.5,1499.7953220222048,1.0278898249854032,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,11.0
+grid_100,1497.5,1499.6548124539297,1.0053049479038028,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,1.0,12.0
+grid_100,1497.5,1498.9450021476187,0.97692287913473,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,13.0
+grid_100,1497.5,1499.9569220007697,0.9951465637260883,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,14.0
+grid_101,1502.5,1501.1439292917348,0.9856640949067597,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,15.0
+grid_100,1497.5,1499.5621300250766,1.0219558692490855,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,1.0,16.0
+grid_101,1502.5,1500.1481783440163,1.0186313184918576,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,1.0,17.0
+grid_101,1502.5,1500.4782724657734,0.9928436294137308,True,`ftol` termination condition is satisfied.,f_max,sine_1Hz,1.0,18.0
+grid_100,1497.5,1499.7095418215993,0.9672331272192888,True,`xtol` termination condition is satisfied.,f_max,sine_1Hz,1.0,19.0
