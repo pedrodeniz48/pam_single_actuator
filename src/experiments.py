@@ -22,6 +22,12 @@ def run_experiment(
     mass=1.0,
     activation_function=None,
     muscle_parameters=None,
+    record_video=False,
+    video_name="simulation",
+    fps=30,
+    gif_fps=20,
+    width=640,
+    height=480,
 ):
     """
     Run one PAM simulation experiment.
@@ -139,6 +145,34 @@ def run_experiment(
 
     records = []
 
+    # ==========================================
+    # Optional video recording
+    # ==========================================
+
+    renderer = None
+    frames = []
+    frame_count = 0
+
+    if record_video:
+
+        model.vis.global_.offwidth = width
+        model.vis.global_.offheight = height
+
+        renderer = mujoco.Renderer(
+            model,
+            height=height,
+            width=width,
+        )
+
+        camera = mujoco.MjvCamera()
+
+        # Same camera configuration as main.py
+        # camera.lookat[:] = [0.0, 0.0, 1.0]
+        camera.distance = 0.8
+        camera.lookat[:] = [0.0, 0.0, 0.8]
+        camera.azimuth = 90
+        camera.elevation = 0
+
     ###########################################################
     # Simulation
     ###########################################################
@@ -181,6 +215,70 @@ def run_experiment(
         )
 
         mujoco.mj_step(model, data)
+
+        if record_video:
+            if data.time >= frame_count / fps:
+
+                renderer.update_scene(
+                    data,
+                    camera=camera,
+                )
+
+                frame = renderer.render()
+
+                frames.append(frame.copy())
+
+                frame_count += 1
+
+    # ==========================================
+    # Export recording
+    # ==========================================
+
+    if record_video:
+
+        import imageio.v2 as imageio
+        from PIL import Image
+
+        renderer.close()
+
+        if frames:
+
+            video_folder = RESULTS_PATH / "videos"
+            video_folder.mkdir(
+                parents=True,
+                exist_ok=True,
+            )
+
+            video_path = video_folder / f"{video_name}.mp4"
+            gif_path = video_folder / f"{video_name}.gif"
+
+            # Export MP4
+            imageio.mimwrite(
+                str(video_path),
+                frames,
+                fps=fps,
+                codec="libx264",
+            )
+
+            # Export GIF
+            gif_step = max(1, round(fps / gif_fps))
+
+            gif_frames = [
+                Image.fromarray(frame)
+                for frame in frames[::gif_step]
+            ]
+
+            gif_frames[0].save(
+                gif_path,
+                save_all=True,
+                append_images=gif_frames[1:],
+                duration=round(1000 * gif_step / fps),
+                loop=0,
+                optimize=True,
+            )
+
+            print(f"Video saved: {video_path}")
+            print(f"GIF saved: {gif_path}")
 
     return pd.DataFrame(records)
 

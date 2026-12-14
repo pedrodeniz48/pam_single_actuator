@@ -224,7 +224,10 @@ fig1 = plt.figure()
 plt.plot(
     summary_df["frequency"],
     summary_df["delta_velocity"],
+    color="#333333",
     marker="o",
+    linewidth=1.5,
+    markersize=4
 )
 
 plt.xlabel(

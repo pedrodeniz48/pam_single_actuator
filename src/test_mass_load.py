@@ -110,9 +110,9 @@ for mass in masses:
     # Main metrics
     # --------------------------------------------------------
 
-    max_contraction = (
-        response["tendon_contraction"].max()
-    )
+    # max_contraction = (
+    #     response["tendon_contraction"].max()
+    # )
 
     max_tendon_velocity = (
         response["tendon_velocity"]
